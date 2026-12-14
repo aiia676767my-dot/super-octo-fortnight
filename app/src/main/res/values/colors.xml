@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#1565C0</color>
+    <color name="primary_dark">#0D47A1</color>
+    <color name="accent">#FF6D00</color>
+    <color name="bg_screen">#F5F7FA</color>
+    <color name="card_bg">#FFFFFF</color>
+    <color name="text_primary">#1A1C1E</color>
+    <color name="text_secondary">#5F6368</color>
+    <color name="overlay_bg">#E61E222A</color>
+    <color name="tap_marker_fill">#D91565C0</color>
+    <color name="swipe_start_fill">#D9FF6D00</color>
+    <color name="swipe_end_fill">#D92E7D32</color>
+</resources>

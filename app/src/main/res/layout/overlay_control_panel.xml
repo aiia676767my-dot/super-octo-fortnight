@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_overlay_panel"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:padding="6dp">
+
+    <ImageView
+        android:id="@+id/btnDragHandle"
+        android:layout_width="36dp"
+        android:layout_height="28dp"
+        android:contentDescription="Переместить панель"
+        android:padding="2dp"
+        android:src="@drawable/ic_drag" />
+
+    <ImageButton
+        android:id="@+id/btnPlayPause"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:contentDescription="Старт"
+        android:src="@drawable/ic_play" />
+
+    <TextView
+        android:id="@+id/tvCycleStatus"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="4dp"
+        android:text="1т"
+        android:textColor="#CFD8DC"
+        android:textSize="11sp"
+        android:textStyle="bold" />
+
+    <LinearLayout
+        android:id="@+id/collapsibleActionsGroup"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:orientation="vertical">
+
+        <ImageButton
+            android:id="@+id/btnAddTap"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="Добавить точку тапа"
+            android:src="@drawable/ic_add_tap" />
+
+        <ImageButton
+            android:id="@+id/btnAddSwipe"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="Добавить свайп"
+            android:src="@drawable/ic_add_swipe" />
+
+        <ImageButton
+            android:id="@+id/btnRemoveLast"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="Удалить последнюю точку"
+            android:src="@drawable/ic_remove" />
+
+        <ImageButton
+            android:id="@+id/btnOverlaySettings"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="Настройки пресета"
+            android:src="@drawable/ic_settings" />
+    </LinearLayout>
+
+    <ImageButton
+        android:id="@+id/btnCollapse"
+        android:layout_width="36dp"
+        android:layout_height="32dp"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:contentDescription="Свернуть панель"
+        android:src="@drawable/ic_collapse" />
+
+    <ImageButton
+        android:id="@+id/btnCloseOverlay"
+        android:layout_width="36dp"
+        android:layout_height="32dp"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:contentDescription="Закрыть панель"
+        android:src="@drawable/ic_close" />
+
+</LinearLayout>
